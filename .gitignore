@@ -1,0 +1,26 @@
+# ESP-IDF build output and local config
+firmware/build/
+firmware/sdkconfig
+firmware/sdkconfig.old
+sdkconfig
+sdkconfig.old
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local secrets / runtime state (never commit real values)
+*.local.json
+config.json
+!config.example.json
+.env
+*.log

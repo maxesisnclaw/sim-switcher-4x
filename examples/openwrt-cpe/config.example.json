@@ -1,0 +1,30 @@
+{
+  "board_url": "http://192.168.1.100",
+  "token": "change-me-please",
+  "state_dir": "/tmp/sim-switcher",
+  "confirm_timeout_s": 180,
+  "settle_s": 3,
+  "probe": {
+    "interval_s": 30,
+    "targets": ["223.5.5.5", "119.29.29.29"],
+    "iface": "",
+    "down_warn_s": 300,
+    "failover_after_s": 1800
+  },
+  "failover": {
+    "daily_limit": 2,
+    "cooldown_s": 3600,
+    "populated": [1, 2],
+    "order": [1, 2, 3, 4],
+    "slots": {
+      "1": {"name": "primary", "allow_failover": true},
+      "2": {"name": "backup-1", "allow_failover": true},
+      "3": {"name": "spare-1", "allow_failover": false},
+      "4": {"name": "spare-2", "allow_failover": false}
+    }
+  },
+  "modem": {
+    "at_device": "",
+    "note": "填自家 CPE 的 AT 口设备路径（如 /dev/ttyUSB2），留空时钩子只打印将要发送的命令"
+  }
+}

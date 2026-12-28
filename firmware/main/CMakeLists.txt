@@ -1,0 +1,23 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "switcher.c"
+        "wifi_mgr.c"
+        "http_api.c"
+        "serial_cli.c"
+    INCLUDE_DIRS "."
+    REQUIRES
+        driver
+        esp_driver_gpio
+        esp_driver_ledc
+        esp_driver_usb_serial_jtag
+        esp_wifi
+        esp_netif
+        esp_event
+        esp_http_server
+        esp_timer
+        nvs_flash
+        app_update
+        json
+        esp_system
+)
